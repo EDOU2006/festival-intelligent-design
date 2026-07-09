@@ -5,7 +5,7 @@ d'affluence simulée, communication IoT et contrôle d'accès, autour d'un
 parcours cohérent **de la réservation d'un visiteur jusqu'à son passage à
 l'entrée d'une exposition**.
 
-> **Dépôt** : `<A COMPLÉTER — url Github/Gitlab du dépôt>`
+> **Dépôt** : https://github.com/EDOU2006/festival-intelligent-design
 > **PDF de mise en place de la solution** : voir `docs/Festival_Intelligent_Design_Dossier_Solution.pdf`
 
 ## Sommaire du dépôt
