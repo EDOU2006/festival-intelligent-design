@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "festival/L1/E1/affluence",
+    "message": {
+      "sensor_id": "SENS-E1-01",
+      "exposition_id": "E1",
+      "lieu_id": "L1",
+      "timestamp": "2026-07-09T12:35:58Z",
+      "event": "ENTREE",
+      "occupation_apres_evenement": 1,
+      "battery_pct": 100.0,
+      "signal_rssi_dbm": -62,
+      "message_type": "AFFLUENCE_UPDATE",
+      "capacite_max": 80
+    }
+  },
+  {
+    "topic": "festival/L1/E1/affluence",
+    "message": {
+      "sensor_id": "SENS-E1-01",
+      "exposition_id": "E1",
+      "lieu_id": "L1",
+      "timestamp": "2026-07-09T12:35:58Z",
+      "event": "ENTREE",
+      "occupation_apres_evenement": 2,
+      "battery_pct": 100.0,
+      "signal_rssi_dbm": -57,
+      "message_type": "AFFLUENCE_UPDATE",
+      "capacite_max": 80
+    }
+  },
+  {
+    "topic": "festival/L1/E1/affluence",
+    "message": {
+      "sensor_id": "SENS-E1-01",
+      "exposition_id": "E1",
+      "lieu_id": "L1",
+      "timestamp": "2026-07-09T12:35:58Z",
+      "event": "ENTREE",
+      "occupation_apres_evenement": 3,
+      "battery_pct": 100.0,
+      "signal_rssi_dbm": -45,
+      "message_type": "AFFLUENCE_UPDATE",
+      "capacite_max": 80
+    }
+  },
+  {
+    "topic": "festival/L1/E1/alerte",
+    "message": {
+      "message_type": "ALERT",
+      "source": "SENS-E1-01",
+      "severity": "WARNING",
+      "code": "LOW_BATTERY",
+      "timestamp": "2026-07-09T12:35:58Z",
+      "details": "Batterie du capteur à 14%, remplacement recommandé sous 24h."
+    }
+  },
+  {
+    "topic": "festival/L1/controle-acces/GATE-E1-01/event",
+    "message": {
+      "message_type": "ACCESS_EVENT",
+      "device_id": "GATE-E1-01",
+      "exposition_id": "E1",
+      "timestamp": "2026-07-09T12:35:58Z",
+      "ticket_id": "B-9981",
+      "visiteur_id": "V123",
+      "resultat": "GRANTED",
+      "etat_final_machine": "ACCES_AUTORISE",
+      "motif": "Billet valide, créneau conforme, capacité disponible"
+    }
+  }
+]

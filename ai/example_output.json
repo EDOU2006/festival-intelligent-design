@@ -1,0 +1,14 @@
+[
+  {
+    "exposition_id": "E1",
+    "titre": "Portraits d'un siècle",
+    "score_total": 0.638,
+    "explication": {
+      "affinite_contenu": 0.333,
+      "disponibilite_salle": 0.75,
+      "proximite_geo": 1.0,
+      "compatibilite_creneau": 1.0
+    },
+    "raison": "Recommandé car correspond partiellement à vos goûts, salle peu fréquentée actuellement (25% de la capacité), proche de votre dernier arrêt."
+  }
+]
